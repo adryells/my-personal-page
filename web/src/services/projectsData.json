@@ -2,190 +2,169 @@
   "pt": [
     {
       "title": "Personal Page",
-      "overview": "Este projeto é uma página pessoal que desenvolvi utilizando tecnologias modernas como Vite, React e TypeScript. A página serve como um portfólio interativo e dinâmico, onde apresento informações sobre mim, minhas habilidades, projetos anteriores e formas de contato.",
-      "technologies": "Vite, ReactJS, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
-      "functionalities": "Design Responsivo, Portfólio de Projetos",
+      "overview": "Site pessoal e portfólio desenvolvido com Vite, React e TypeScript, integrado a backend em Java (Spring Boot) e PostgreSQL. Conta com suporte multilíngue (PT/EN/ES), tema claro/escuro adaptativo, transições nativas entre rotas e deploy automatizado.",
+      "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
+      "functionalities": "Design Responsivo, i18n, Dark/Light Mode, Portfólio & Currículo",
       "hosting": "Render",
       "projectLink": "https://www.adryell.com",
       "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
-        {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
+        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
       ]
     },
     {
-      "title": "Github Followers Manager",
-      "overview": "O Github Followers Manager é uma aplicação desktop desenvolvida em Java que permite aos usuários gerenciar seus seguidores no GitHub de forma fácil e eficiente. A aplicação fornece uma interface gráfica intuitiva para visualizar, filtrar e interagir com a lista de seguidores, novos seguidores e usuários que deixaram de seguir.",
-      "technologies": "Java, Swing, Github API e SQLite",
-      "functionalities": "Integração com API externa",
-      "codeLink": "https://github.com/adryells/github-followers-manager",
-      "contributors": [
-        {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
-      ]
+      "title": "Algoritmo Tricolor",
+      "overview": "Desenvolvimento e gestão técnica do portal oficial do canal Algoritmo Tricolor em produção, focado em performance, experiência do usuário e manutenção contínua da plataforma web.",
+      "technologies": "TypeScript, React, Next.js, Vercel",
+      "functionalities": "Portal em Produção, Gestão Técnica, Alta Disponibilidade",
+      "hosting": "Vercel",
+      "projectLink": "https://algoritmotricolor.com.br/"
     },
     {
-      "title": "TFA",
-      "overview": "O projeto TFA (Time to Finish Watching an Anime) é uma aplicação web desenvolvida para ajudar os usuários a acompanhar o progresso e o tempo necessário para finalizar a visualização de animes.",
-      "technologies": "Vite, ReactJS, TypeScript, Caddy, Docker, SQLAlchemy (PostgreSQL), GraphQL Python (FastAPI)",
-      "functionalities": "Design Responsivo, Portfólio de Projetos",
+      "comingSoon": true,
+      "title": "Rumo",
+      "overview": "Produto web em fase final de preparação para lançamento comercial. Desenvolvido com arquitetura moderna em TypeScript e deploy contínuo.",
+      "technologies": "TypeScript, React, Vite, Vercel",
+      "functionalities": "Produto SaaS em Lançamento",
+      "hosting": "Vercel"
+    },
+    {
+      "title": "FastAPI Distributed Systems & Observability Labs",
+      "overview": "Conjunto de laboratórios de arquitetura backend em Python explorando microsserviços com FastAPI, mensageria assíncrona (RabbitMQ e Kafka), cache e filas com Redis, persistência em MongoDB e observabilidade completa com OpenTelemetry, Prometheus e Grafana.",
+      "technologies": "Python, FastAPI, OpenTelemetry, Grafana, Prometheus, RabbitMQ, Kafka, Redis, MongoDB",
+      "functionalities": "Tracing & Métricas, Mensageria Assíncrona, Microsserviços, Cache & Filas",
+      "codeLink": "https://github.com/adryells/fastapi-metrics"
+    },
+    {
+      "title": "TFA — Time to Finish an Anime",
+      "overview": "Aplicação web containerizada desenvolvida para calcular estimativas e acompanhar o progresso de séries e animes, combinando API assíncrona em FastAPI com cache e persistência em PostgreSQL.",
+      "technologies": "Python, FastAPI, GraphQL, SQLAlchemy, PostgreSQL, Vite, React, TypeScript, Docker, Caddy",
+      "functionalities": "Arquitetura Assíncrona, API GraphQL, Design Responsivo",
       "hosting": "Vercel",
       "projectLink": "https://timefinishanime.vercel.app/",
       "codeLink": "https://github.com/adryells/tfa"
     },
     {
-      "title": "Caxias",
-      "overview": "Website sobre a cidade de caxias - MA",
-      "technologies": "HTML, CSS",
-      "functionalities": "Landing page não interativa",
-      "hosting": "Github",
-      "projectLink": "https://adryells.github.io/caxias/",
-      "codeLink": "https://github.com/adryells/caxias"
-    },
-    {
-      "title": "Funny Polls",
-      "overview": "Este projeto provê uma lista de enquetes de diferentes temas e armazena os resultados.",
-      "technologies": "Django, SQLite, HTML, CSS",
-      "functionalities": "Listagem de enquetes, Armazenamento de votos",
-      "codeLink": "https://github.com/adryells/FunnyPolls"
-    },
-    {
-      "title": "AgendaDeContatos",
-      "overview": "Um simples gerenciador de contatos.",
-      "technologies": "Django, Bootstrap, SQLite",
-      "functionalities": "Admin de contatos, Listagem e busca de contatos",
-      "codeLink": "https://github.com/adryells/AgendaDeContatos"
-    },
-    {
-      "title": "Biblios",
-      "overview": "Aplicação web desenvolvida com Django para gerenciamento de acervo de livros, permitindo cadastrar, listar, atualizar e remover títulos com persistência em SQLite.",
-      "technologies": "Django, SQLite, HTML, CSS",
-      "functionalities": "Listagem, deleção, adição e atualização de livros",
-      "codeLink": "https://github.com/adryells/biblios"
+      "title": "Github Followers Manager",
+      "overview": "Aplicação desktop desenvolvida em Java para gerenciar seguidores no GitHub de forma eficiente, permitindo visualizar, filtrar e acompanhar novos seguidores e unfollowers via integração com a GitHub API.",
+      "technologies": "Java, Swing, GitHub API, SQLite",
+      "functionalities": "Integração com API Externa, Filtros Locais, Persistência SQLite",
+      "codeLink": "https://github.com/adryells/github-followers-manager",
+      "contributors": [
+        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+      ]
     }
   ],
   "en": [
     {
       "title": "Personal Page",
-      "overview": "This project is a personal page I developed using modern technologies like Vite, React, and TypeScript. The page serves as an interactive and dynamic portfolio where I present information about myself, my skills, previous projects, and contact methods.",
-      "technologies": "Vite, ReactJS, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
-      "functionalities": "Responsive Design, Project Portfolio",
+      "overview": "Personal website and portfolio built with Vite, React, and TypeScript, paired with a Java (Spring Boot) and PostgreSQL backend. Features multi-language support (PT/EN/ES), adaptive light/dark theme, native view transitions, and automated deployment.",
+      "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
+      "functionalities": "Responsive Design, i18n, Dark/Light Mode, Portfolio & Resume",
       "hosting": "Render",
       "projectLink": "https://www.adryell.com",
       "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
-        {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
+        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
       ]
     },
     {
-      "title": "Github Followers Manager",
-      "overview": "The Github Followers Manager is a desktop application developed in Java that allows users to manage their followers on GitHub easily and efficiently. The application provides an intuitive graphical interface to view, filter, and interact with the list of followers, new followers, and unfollowers.",
-      "technologies": "Java, Swing, Github API and SQLite",
-      "functionalities": "Integration with external API",
-      "codeLink": "https://github.com/adryells/github-followers-manager",
-      "contributors": [
-        {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
-      ]
+      "title": "Algoritmo Tricolor",
+      "overview": "Development and technical management of the official production web platform for the Algoritmo Tricolor channel, focused on performance, user experience, and ongoing platform reliability.",
+      "technologies": "TypeScript, React, Next.js, Vercel",
+      "functionalities": "Production Web Platform, Technical Management, High Availability",
+      "hosting": "Vercel",
+      "projectLink": "https://algoritmotricolor.com.br/"
     },
     {
-      "title": "TFA",
-      "overview": "The TFA (Time to Finish Watching an Anime) project is a web application developed to help users track their progress and the time needed to finish watching anime.",
-      "technologies": "Vite, ReactJS, TypeScript, Caddy, Docker, SQLAlchemy (PostgreSQL), GraphQL Python (FastAPI)",
-      "functionalities": "Responsive Design, Project Portfolio",
+      "comingSoon": true,
+      "title": "Rumo",
+      "overview": "Web product in final preparation for commercial launch. Built with a modern TypeScript architecture and continuous deployment.",
+      "technologies": "TypeScript, React, Vite, Vercel",
+      "functionalities": "Upcoming SaaS Product",
+      "hosting": "Vercel"
+    },
+    {
+      "title": "FastAPI Distributed Systems & Observability Labs",
+      "overview": "Collection of Python backend architecture labs exploring FastAPI microservices, asynchronous messaging (RabbitMQ and Kafka), Redis caching and queues, MongoDB persistence, and full observability with OpenTelemetry, Prometheus, and Grafana.",
+      "technologies": "Python, FastAPI, OpenTelemetry, Grafana, Prometheus, RabbitMQ, Kafka, Redis, MongoDB",
+      "functionalities": "Tracing & Metrics, Async Messaging, Microservices, Caching & Queues",
+      "codeLink": "https://github.com/adryells/fastapi-metrics"
+    },
+    {
+      "title": "TFA — Time to Finish an Anime",
+      "overview": "Containerized web application built to calculate time estimates and track watch progress, combining an asynchronous FastAPI backend with caching and PostgreSQL persistence.",
+      "technologies": "Python, FastAPI, GraphQL, SQLAlchemy, PostgreSQL, Vite, React, TypeScript, Docker, Caddy",
+      "functionalities": "Async Architecture, GraphQL API, Responsive Design",
       "hosting": "Vercel",
       "projectLink": "https://timefinishanime.vercel.app/",
       "codeLink": "https://github.com/adryells/tfa"
     },
     {
-      "title": "Caxias",
-      "overview": "Website about the city of Caxias - MA",
-      "technologies": "HTML, CSS",
-      "functionalities": "Non-interactive landing page",
-      "hosting": "Github",
-      "projectLink": "https://adryells.github.io/caxias/",
-      "codeLink": "https://github.com/adryells/caxias"
-    },
-    {
-      "title": "Funny Polls",
-      "overview": "This project provides a list of polls on different topics and stores the results.",
-      "technologies": "Django, SQLite, HTML, CSS",
-      "functionalities": "Poll listing, Vote storage",
-      "codeLink": "https://github.com/adryells/FunnyPolls"
-    },
-    {
-      "title": "AgendaDeContatos",
-      "overview": "A simple contact manager.",
-      "technologies": "Django, Bootstrap, SQLite",
-      "functionalities": "Contact admin, Contact listing and search",
-      "codeLink": "https://github.com/adryells/AgendaDeContatos"
-    },
-    {
-      "title": "Biblios",
-      "overview": "Web application built with Django for managing a book catalog, supporting listing, adding, updating, and deleting records backed by SQLite.",
-      "technologies": "Django, SQLite, HTML, CSS",
-      "functionalities": "Book listing, deletion, addition, and update",
-      "codeLink": "https://github.com/adryells/biblios"
+      "title": "Github Followers Manager",
+      "overview": "Desktop application built in Java to manage GitHub followers efficiently, enabling users to inspect, filter, and track new followers and unfollowers through the GitHub API.",
+      "technologies": "Java, Swing, GitHub API, SQLite",
+      "functionalities": "External API Integration, Local Filtering, SQLite Persistence",
+      "codeLink": "https://github.com/adryells/github-followers-manager",
+      "contributors": [
+        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+      ]
     }
   ],
   "es": [
     {
       "title": "Página Personal",
-      "overview": "Este proyecto es una página personal que desarrollé utilizando tecnologías modernas como Vite, React y TypeScript. La página sirve como un portafolio interactivo y dinámico, donde presento información sobre mí, mis habilidades, proyectos anteriores y métodos de contacto.",
-      "technologies": "Vite, ReactJS, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
-      "functionalities": "Diseño Responsivo, Portafolio de Proyectos",
+      "overview": "Sitio personal y portafolio desarrollado con Vite, React y TypeScript, integrado con backend en Java (Spring Boot) y PostgreSQL. Incluye soporte multiidioma (PT/EN/ES), tema claro/oscuro adaptativo, transiciones nativas y despliegue automatizado.",
+      "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
+      "functionalities": "Diseño Responsivo, i18n, Modo Claro/Oscuro, Portafolio y Currículum",
       "hosting": "Render",
       "projectLink": "https://www.adryell.com",
       "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
-        {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
+        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
       ]
     },
     {
-      "title": "Gestor de Seguidores de Github",
-      "overview": "El Gestor de Seguidores de Github es una aplicación de escritorio desarrollada en Java que permite a los usuarios gestionar sus seguidores en GitHub de manera fácil y eficiente. La aplicación proporciona una interfaz gráfica intuitiva para ver, filtrar e interactuar con la lista de seguidores, nuevos seguidores y usuarios que dejaron de seguir.",
-      "technologies": "Java, Swing, Github API y SQLite",
-      "functionalities": "Integración con API externa",
-      "codeLink": "https://github.com/adryells/github-followers-manager",
-      "contributors": [
-        {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
-      ]
+      "title": "Algoritmo Tricolor",
+      "overview": "Desarrollo y gestión técnica de la plataforma web oficial en producción del canal Algoritmo Tricolor, enfocada en rendimiento, experiencia de usuario y confiabilidad continua.",
+      "technologies": "TypeScript, React, Next.js, Vercel",
+      "functionalities": "Plataforma en Producción, Gestión Técnica, Alta Disponibilidad",
+      "hosting": "Vercel",
+      "projectLink": "https://algoritmotricolor.com.br/"
     },
     {
-      "title": "TFA",
-      "overview": "El proyecto TFA (Time to Finish Watching an Anime) es una aplicación web desarrollada para ayudar a los usuarios a seguir su progreso y el tiempo necesario para terminar de ver animes.",
-      "technologies": "Vite, ReactJS, TypeScript, Caddy, Docker, SQLAlchemy (PostgreSQL), GraphQL Python (FastAPI)",
-      "functionalities": "Diseño Responsivo, Portafolio de Proyectos",
+      "comingSoon": true,
+      "title": "Rumo",
+      "overview": "Producto web en fase final de preparación para lanzamiento comercial. Desarrollado con arquitectura moderna en TypeScript y despliegue continuo.",
+      "technologies": "TypeScript, React, Vite, Vercel",
+      "functionalities": "Próximo Producto SaaS",
+      "hosting": "Vercel"
+    },
+    {
+      "title": "FastAPI Distributed Systems & Observability Labs",
+      "overview": "Conjunto de laboratorios de arquitectura backend en Python explorando microservicios con FastAPI, mensajería asíncrona (RabbitMQ y Kafka), caché y colas con Redis, persistencia en MongoDB y observabilidad completa con OpenTelemetry, Prometheus y Grafana.",
+      "technologies": "Python, FastAPI, OpenTelemetry, Grafana, Prometheus, RabbitMQ, Kafka, Redis, MongoDB",
+      "functionalities": "Tracing y Métricas, Mensajería Asíncrona, Microservicios, Caché y Colas",
+      "codeLink": "https://github.com/adryells/fastapi-metrics"
+    },
+    {
+      "title": "TFA — Time to Finish an Anime",
+      "overview": "Aplicación web en contenedores diseñada para calcular estimaciones de tiempo y seguir el progreso de series y animes, combinando una API asíncrona en FastAPI con caché y persistencia en PostgreSQL.",
+      "technologies": "Python, FastAPI, GraphQL, SQLAlchemy, PostgreSQL, Vite, React, TypeScript, Docker, Caddy",
+      "functionalities": "Arquitectura Asíncrona, API GraphQL, Diseño Responsivo",
       "hosting": "Vercel",
       "projectLink": "https://timefinishanime.vercel.app/",
       "codeLink": "https://github.com/adryells/tfa"
     },
     {
-      "title": "Caxias",
-      "overview": "Sitio web sobre la ciudad de Caxias - MA",
-      "technologies": "HTML, CSS",
-      "functionalities": "Página de destino no interactiva",
-      "hosting": "Github",
-      "projectLink": "https://adryells.github.io/caxias/",
-      "codeLink": "https://github.com/adryells/caxias"
-    },
-    {
-      "title": "Funny Polls",
-      "overview": "Este proyecto ofrece una lista de encuestas sobre diferentes temas y almacena los resultados.",
-      "technologies": "Django, SQLite, HTML, CSS",
-      "functionalities": "Listado de encuestas, Almacenamiento de votos",
-      "codeLink": "https://github.com/adryells/FunnyPolls"
-    },
-    {
-      "title": "AgendaDeContactos",
-      "overview": "Un sencillo gestor de contactos.",
-      "technologies": "Django, Bootstrap, SQLite",
-      "functionalities": "Administración de contactos, Listado y búsqueda de contactos",
-      "codeLink": "https://github.com/adryells/AgendaDeContatos"
-    },
-    {
-      "title": "Biblios",
-      "overview": "Aplicación web desarrollada con Django para gestionar un catálogo de libros, permitiendo listar, agregar, actualizar y eliminar registros con SQLite.",
-      "technologies": "Django, SQLite, HTML, CSS",
-      "functionalities": "Listado, eliminación, adición y actualización de libros",
-      "codeLink": "https://github.com/adryells/biblios"
+      "title": "Gestor de Seguidores de Github",
+      "overview": "Aplicación de escritorio desarrollada en Java para gestionar seguidores en GitHub de manera eficiente, permitiendo visualizar, filtrar y seguir nuevos seguidores y unfollowers mediante la API de GitHub.",
+      "technologies": "Java, Swing, GitHub API, SQLite",
+      "functionalities": "Integración con API Externa, Filtros Locales, Persistencia SQLite",
+      "codeLink": "https://github.com/adryells/github-followers-manager",
+      "contributors": [
+        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+      ]
     }
   ]
 }

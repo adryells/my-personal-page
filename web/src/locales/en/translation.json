@@ -65,6 +65,7 @@
   "projects_subtitle": "A curated collection of backend services, web apps, and developer tools I've built.",
   "filter_all": "All",
   "featured_badge": "Featured",
+  "coming_soon_badge": "Coming Soon",
   "skills_languages": "Languages",
   "skills_frameworks": "Frameworks & APIs",
   "skills_architecture": "Architecture & Async",

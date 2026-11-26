@@ -133,6 +133,20 @@
   border: 1px solid color-mix(in oklab, var(--accent) 35%, transparent);
 }
 
+.comingSoonBadge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--emerald-soft);
+  color: var(--emerald);
+  border: 1px solid color-mix(in oklab, var(--emerald) 35%, transparent);
+  white-space: nowrap;
+}
+
 .overview {
   font-size: 0.95rem;
   line-height: 1.65;

@@ -8,6 +8,7 @@ import styles from './Projects.module.css';
 
 interface Project {
   hidden?: boolean;
+  comingSoon?: boolean;
   title: string;
   overview: string;
   technologies?: string;
@@ -92,6 +93,7 @@ const Projects: React.FC = () => {
                   <div className={styles.cardTitleRow}>
                     <h2 className={styles.cardTitle}>{p.title}</h2>
                     {isFeatured && <span className={styles.featuredBadge}>{t('featured_badge')}</span>}
+                    {p.comingSoon && <span className={styles.comingSoonBadge}>{t('coming_soon_badge')}</span>}
                   </div>
                   <p className={styles.overview}>{p.overview}</p>
                 </div>
