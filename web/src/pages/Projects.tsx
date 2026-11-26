@@ -1,10 +1,13 @@
-import React from 'react';
+import React, { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { FiExternalLink, FiLayers, FiServer, FiUsers } from 'react-icons/fi';
+import { FaGithub } from 'react-icons/fa';
 import data from '../services/projectsData.json';
 import Seo from '../components/Seo';
 import styles from './Projects.module.css';
 
 interface Project {
+  hidden?: boolean;
   title: string;
   overview: string;
   technologies?: string;
@@ -15,69 +18,158 @@ interface Project {
   contributors?: Array<{ name: string; url: string }>;
 }
 
+const FILTERS = [
+  { key: 'all', match: null },
+  { key: 'Python', match: ['python', 'fastapi', 'django'] },
+  { key: 'Java', match: ['java', 'spring'] },
+  { key: 'TypeScript / React', match: ['typescript', 'react', 'vite'] },
+] as const;
+
 const Projects: React.FC = () => {
   const { i18n, t } = useTranslation();
-  const projects: Project[] = (data as any)[i18n.language] || (data as any).en;
+  const [activeFilter, setActiveFilter] = useState<string>('all');
+
+  const projects: Project[] = useMemo(() => {
+    const list = (data as Record<string, Project[]>)[i18n.language] || (data as Record<string, Project[]>).en;
+    return list.filter((p) => !p.hidden);
+  }, [i18n.language]);
+
+  const filteredProjects = useMemo(() => {
+    if (activeFilter === 'all') return projects;
+    const filterObj = FILTERS.find((f) => f.key === activeFilter);
+    if (!filterObj || !filterObj.match) return projects;
+    return projects.filter((p) => {
+      const tech = (p.technologies || '').toLowerCase();
+      return filterObj.match!.some((kw) => tech.includes(kw));
+    });
+  }, [projects, activeFilter]);
 
   return (
     <>
       <Seo
-        title={`Adryell – ${t('projects')}`}
-        description="List of projects built by Adryell"
+        title={`Paulo Adryell — ${t('projects')}`}
+        description="List of projects built by Paulo Adryell"
         url="https://www.adryell.com/projects"
         twitterCard="summary"
       />
       <div className={styles.container}>
-        <h1>{t('projects')}</h1>
-        <div className={styles.grid}>
-        {projects.map((p, idx) => (
-          <div key={idx} className={styles.card}>
-            <h2>{p.title}</h2>
-            <p>{p.overview}</p>
-            {p.technologies && (
-              <p>
-                <strong>{t('usedTech')}:</strong> {p.technologies}
-              </p>
-            )}
-            {p.functionalities && (
-              <p>
-                <strong>{t('functionalities')}:</strong> {p.functionalities}
-              </p>
-            )}
-            {p.hosting && (
-              <p>
-                <strong>{t('hosting')}:</strong> {p.hosting}
-              </p>
-            )}
-            {p.projectLink && (
-              <p>
-                <a href={p.projectLink} target="_blank" rel="noopener noreferrer">
-                  {t('projectLink')}
-                </a>
-              </p>
-            )}
-            {p.codeLink && (
-              <p>
-                <a href={p.codeLink} target="_blank" rel="noopener noreferrer">
-                  {t('codeLink')}
-                </a>
-              </p>
-            )}
-            {p.contributors && p.contributors.length > 0 && (
-              <p>
-                <strong>{t('contributors')}:</strong>{' '}
-                {p.contributors.map((c, i) => (
-                  <span key={i}>
-                    <a href={c.url} target="_blank" rel="noopener noreferrer">
-                      {c.name}
-                    </a>
-                    {i < p.contributors!.length - 1 && ', '}
-                  </span>
-                ))}
-              </p>
-            )}
+        <div className={styles.pageHeader}>
+          <div>
+            <h1 className={styles.title}>{t('projects')}</h1>
+            <p className={styles.subtitle}>{t('projects_subtitle')}</p>
           </div>
-        ))}
+          <div className={styles.filterBar} role="group" aria-label="Filter projects by technology">
+            {FILTERS.map((f) => {
+              const isSelected = activeFilter === f.key;
+              return (
+                <button
+                  key={f.key}
+                  type="button"
+                  onClick={() => setActiveFilter(f.key)}
+                  aria-pressed={isSelected}
+                  className={`${styles.filterBtn} ${isSelected ? styles.filterActive : ''}`}
+                >
+                  {f.key === 'all' ? t('filter_all') : f.key}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <div className={styles.grid}>
+          {filteredProjects.map((p, idx) => {
+            const techList = p.technologies
+              ? p.technologies.split(',').map((item) => item.trim()).filter(Boolean)
+              : [];
+            const isFeatured = activeFilter === 'all' && idx === 0;
+
+            return (
+              <article
+                key={p.title}
+                className={`${styles.card} ${isFeatured ? styles.featuredCard : ''} scrollReveal`}
+              >
+                <div className={styles.cardTop}>
+                  <div className={styles.cardTitleRow}>
+                    <h2 className={styles.cardTitle}>{p.title}</h2>
+                    {isFeatured && <span className={styles.featuredBadge}>{t('featured_badge')}</span>}
+                  </div>
+                  <p className={styles.overview}>{p.overview}</p>
+                </div>
+
+                {techList.length > 0 && (
+                  <div className={styles.techList} aria-label={t('usedTech')}>
+                    {techList.map((tech) => (
+                      <span key={tech} className={styles.techPill}>
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
+                )}
+
+                <div className={styles.metaList}>
+                  {p.functionalities && (
+                    <div className={styles.metaItem}>
+                      <FiLayers size={14} aria-hidden="true" />
+                      <span>
+                        <strong>{t('functionalities')}:</strong> {p.functionalities}
+                      </span>
+                    </div>
+                  )}
+                  {p.hosting && (
+                    <div className={styles.metaItem}>
+                      <FiServer size={14} aria-hidden="true" />
+                      <span>
+                        <strong>{t('hosting')}:</strong> {p.hosting}
+                      </span>
+                    </div>
+                  )}
+                  {p.contributors && p.contributors.length > 0 && (
+                    <div className={styles.metaItem}>
+                      <FiUsers size={14} aria-hidden="true" />
+                      <span>
+                        <strong>{t('contributors')}:</strong>{' '}
+                        {p.contributors.map((c, i) => (
+                          <span key={c.name}>
+                            <a href={c.url} target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>
+                              {c.name}
+                            </a>
+                            {i < p.contributors!.length - 1 && ', '}
+                          </span>
+                        ))}
+                      </span>
+                    </div>
+                  )}
+                </div>
+
+                {(p.projectLink || p.codeLink) && (
+                  <div className={styles.cardActions}>
+                    {p.projectLink && (
+                      <a
+                        href={p.projectLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.actionPrimary}
+                      >
+                        <FiExternalLink size={15} aria-hidden="true" />
+                        <span>{t('projectLink')}</span>
+                      </a>
+                    )}
+                    {p.codeLink && (
+                      <a
+                        href={p.codeLink}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={styles.actionSecondary}
+                      >
+                        <FaGithub size={15} aria-hidden="true" />
+                        <span>{t('codeLink')}</span>
+                      </a>
+                    )}
+                  </div>
+                )}
+              </article>
+            );
+          })}
         </div>
       </div>
     </>
