@@ -6,8 +6,8 @@
       "technologies": "Vite, ReactJS, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
       "functionalities": "Design Responsivo, Portfólio de Projetos",
       "hosting": "Render",
-      "projectLink": "www.adryell.com",
-      "codeLink": "https://github.com/adryells/personal_page",
+      "projectLink": "https://www.adryell.com",
+      "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
         {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
       ]
@@ -29,7 +29,7 @@
       "functionalities": "Design Responsivo, Portfólio de Projetos",
       "hosting": "Vercel",
       "projectLink": "https://timefinishanime.vercel.app/",
-      "codeLink": "https://github.com/adryells/personal_page"
+      "codeLink": "https://github.com/adryells/tfa"
     },
     {
       "title": "Caxias",
@@ -56,7 +56,7 @@
     },
     {
       "title": "Biblios",
-      "overview": "Este projeto é uma página pessoal que desenvolvi utilizando tecnologias modernas como Vite, React e TypeScript. A página serve como um portfólio interativo e dinâmico, onde apresento informações sobre mim, minhas habilidades, projetos anteriores e formas de contato.",
+      "overview": "Aplicação web desenvolvida com Django para gerenciamento de acervo de livros, permitindo cadastrar, listar, atualizar e remover títulos com persistência em SQLite.",
       "technologies": "Django, SQLite, HTML, CSS",
       "functionalities": "Listagem, deleção, adição e atualização de livros",
       "codeLink": "https://github.com/adryells/biblios"
@@ -69,8 +69,8 @@
       "technologies": "Vite, ReactJS, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
       "functionalities": "Responsive Design, Project Portfolio",
       "hosting": "Render",
-      "projectLink": "www.adryell.com",
-      "codeLink": "https://github.com/adryells/personal_page",
+      "projectLink": "https://www.adryell.com",
+      "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
         {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
       ]
@@ -92,7 +92,7 @@
       "functionalities": "Responsive Design, Project Portfolio",
       "hosting": "Vercel",
       "projectLink": "https://timefinishanime.vercel.app/",
-      "codeLink": "https://github.com/adryells/personal_page"
+      "codeLink": "https://github.com/adryells/tfa"
     },
     {
       "title": "Caxias",
@@ -119,7 +119,7 @@
     },
     {
       "title": "Biblios",
-      "overview": "This project is a personal page I developed using modern technologies like Vite, React, and TypeScript. The page serves as an interactive and dynamic portfolio where I present information about myself, my skills, previous projects, and contact methods.",
+      "overview": "Web application built with Django for managing a book catalog, supporting listing, adding, updating, and deleting records backed by SQLite.",
       "technologies": "Django, SQLite, HTML, CSS",
       "functionalities": "Book listing, deletion, addition, and update",
       "codeLink": "https://github.com/adryells/biblios"
@@ -132,8 +132,8 @@
       "technologies": "Vite, ReactJS, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
       "functionalities": "Diseño Responsivo, Portafolio de Proyectos",
       "hosting": "Render",
-      "projectLink": "www.adryell.com",
-      "codeLink": "https://github.com/adryells/personal_page",
+      "projectLink": "https://www.adryell.com",
+      "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
         {"name": "João Arthur Weber", "url": "https://github.com/UdyWeber"}
       ]
@@ -155,7 +155,7 @@
       "functionalities": "Diseño Responsivo, Portafolio de Proyectos",
       "hosting": "Vercel",
       "projectLink": "https://timefinishanime.vercel.app/",
-      "codeLink": "https://github.com/adryells/personal_page"
+      "codeLink": "https://github.com/adryells/tfa"
     },
     {
       "title": "Caxias",
@@ -182,7 +182,7 @@
     },
     {
       "title": "Biblios",
-      "overview": "Este proyecto es una página personal que desarrollé utilizando tecnologías modernas como Vite, React y TypeScript. La página sirve como un portafolio interactivo y dinámico, donde presento información sobre mí, mis habilidades, proyectos anteriores y métodos de contacto.",
+      "overview": "Aplicación web desarrollada con Django para gestionar un catálogo de libros, permitiendo listar, agregar, actualizar y eliminar registros con SQLite.",
       "technologies": "Django, SQLite, HTML, CSS",
       "functionalities": "Listado, eliminación, adición y actualización de libros",
       "codeLink": "https://github.com/adryells/biblios"
