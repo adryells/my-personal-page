@@ -1,6 +1,22 @@
 {
   "pt": [
     {
+      "title": "Barbearia Rodrigo Artes",
+      "overview": "Site da barbearia Rodrigo Artes, em Nova Caxias, com apresentação dos serviços, cortes modernos e degradê, barba com toalha quente, localização e contato para agendamento.",
+      "technologies": "Website Institucional, Vercel",
+      "functionalities": "Serviços, Agendamento pelo WhatsApp, Localização",
+      "hosting": "Vercel",
+      "projectLink": "https://barbearia-rodrigo-artes.vercel.app/"
+    },
+    {
+      "title": "Fátima Brasil — Nail Designer",
+      "overview": "Landing page para Fátima Brasil, nail designer em Nova Caxias, com procedimentos e preços, portfólio de trabalhos, localização e chamada para agendamento.",
+      "technologies": "Landing Page, Vercel",
+      "functionalities": "Procedimentos e Preços, Portfólio, Agendamento, Localização",
+      "hosting": "Vercel",
+      "projectLink": "https://fatima-brasil-landing.vercel.app/"
+    },
+    {
       "title": "Personal Page",
       "overview": "Site pessoal e portfólio desenvolvido com Vite, React e TypeScript, integrado a backend em Java (Spring Boot) e PostgreSQL. Conta com suporte multilíngue (PT/EN/ES), tema claro/escuro adaptativo, transições nativas entre rotas e deploy automatizado.",
       "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
@@ -57,6 +73,22 @@
   ],
   "en": [
     {
+      "title": "Barbearia Rodrigo Artes",
+      "overview": "Website for Rodrigo Artes barbershop in Nova Caxias, featuring its services, modern cuts and fades, hot-towel shaves, location, and booking contact.",
+      "technologies": "Business Website, Vercel",
+      "functionalities": "Services, WhatsApp Booking, Location",
+      "hosting": "Vercel",
+      "projectLink": "https://barbearia-rodrigo-artes.vercel.app/"
+    },
+    {
+      "title": "Fátima Brasil — Nail Designer",
+      "overview": "Landing page for Fátima Brasil, a nail designer in Nova Caxias, with procedures and pricing, a work portfolio, location, and a booking call to action.",
+      "technologies": "Landing Page, Vercel",
+      "functionalities": "Services and Pricing, Portfolio, Booking, Location",
+      "hosting": "Vercel",
+      "projectLink": "https://fatima-brasil-landing.vercel.app/"
+    },
+    {
       "title": "Personal Page",
       "overview": "Personal website and portfolio built with Vite, React, and TypeScript, paired with a Java (Spring Boot) and PostgreSQL backend. Features multi-language support (PT/EN/ES), adaptive light/dark theme, native view transitions, and automated deployment.",
       "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
@@ -112,6 +144,22 @@
     }
   ],
   "es": [
+    {
+      "title": "Barbearia Rodrigo Artes",
+      "overview": "Sitio de la barbería Rodrigo Artes, en Nova Caxias, con sus servicios, cortes modernos y degradados, barba con toalla caliente, ubicación y contacto para reservar.",
+      "technologies": "Sitio Institucional, Vercel",
+      "functionalities": "Servicios, Reservas por WhatsApp, Ubicación",
+      "hosting": "Vercel",
+      "projectLink": "https://barbearia-rodrigo-artes.vercel.app/"
+    },
+    {
+      "title": "Fátima Brasil — Nail Designer",
+      "overview": "Landing page para Fátima Brasil, especialista en uñas en Nova Caxias, con procedimientos y precios, portafolio de trabajos, ubicación y llamada para reservar.",
+      "technologies": "Landing Page, Vercel",
+      "functionalities": "Servicios y Precios, Portafolio, Reservas, Ubicación",
+      "hosting": "Vercel",
+      "projectLink": "https://fatima-brasil-landing.vercel.app/"
+    },
     {
       "title": "Página Personal",
       "overview": "Sitio personal y portafolio desarrollado con Vite, React y TypeScript, integrado con backend en Java (Spring Boot) y PostgreSQL. Incluye soporte multiidioma (PT/EN/ES), tema claro/oscuro adaptativo, transiciones nativas y despliegue automatizado.",
