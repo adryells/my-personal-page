@@ -16,7 +16,7 @@ interface ExperienceEntry {
 
 interface ProjectEntry {
   title: string;
-  year: string;
+  year?: string;
   description: string;
 }
 
@@ -183,7 +183,7 @@ const Resume: React.FC = () => {
                 <article key={idx} className={styles.entryCard}>
                   <div className={styles.entryHeader}>
                     <h3 className={styles.company}>{p.title}</h3>
-                    <span className={styles.metaBadge}>{p.year}</span>
+                    {p.year && <span className={styles.metaBadge}>{p.year}</span>}
                   </div>
                   <p className={styles.projectDesc}>{p.description}</p>
                 </article>

@@ -33,6 +33,15 @@
     ],
     "projects": [
       {
+        "title": "Algoritmo Tricolor",
+        "description": "Portal web oficial desenvolvido com TypeScript, React e Next.js, com foco em experiência de navegação, performance e evolução contínua da plataforma em produção."
+      },
+      {
+        "title": "Rumo",
+        "description": "Produto SaaS em preparação para lançamento, desenvolvido com TypeScript, React e Vite e publicado com deploy contínuo na Vercel."
+      },
+
+      {
         "title": "Personal Page",
         "year": "2024",
         "description": "Personal site with admin panel, own API and full deploy (React, TypeScript, Spring Boot, PostgreSQL)."
@@ -109,6 +118,15 @@
     ],
     "projects": [
       {
+        "title": "Algoritmo Tricolor",
+        "description": "Official web platform built with TypeScript, React, and Next.js, focused on navigation experience, performance, and continuous evolution in production."
+      },
+      {
+        "title": "Rumo",
+        "description": "SaaS product being prepared for launch, built with TypeScript, React, and Vite and published through continuous deployment on Vercel."
+      },
+
+      {
         "title": "Personal Page",
         "year": "2024",
         "description": "Site pessoal com painel admin, API própria e deploy completo (React, TypeScript, Spring Boot, PostgreSQL)."
@@ -184,6 +202,15 @@
       }
     ],
     "projects": [
+      {
+        "title": "Algoritmo Tricolor",
+        "description": "Plataforma web oficial desarrollada con TypeScript, React y Next.js, enfocada en la experiencia de navegación, el rendimiento y la evolución continua en producción."
+      },
+      {
+        "title": "Rumo",
+        "description": "Producto SaaS en preparación para su lanzamiento, desarrollado con TypeScript, React y Vite y publicado mediante despliegue continuo en Vercel."
+      },
+
       {
         "title": "Personal Page",
         "year": "2024",
