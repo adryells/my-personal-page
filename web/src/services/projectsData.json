@@ -2,7 +2,7 @@
   "pt": [
     {
       "title": "Barbearia Rodrigo Artes",
-      "overview": "Site da barbearia Rodrigo Artes, em Nova Caxias, com apresentação dos serviços, cortes modernos e degradê, barba com toalha quente, localização e contato para agendamento.",
+      "overview": "Site institucional de página única organizado em seções de serviços, trabalhos e localização. Apresenta cortes e serviços de barbearia, com chamadas para contato e agendamento pelo WhatsApp e acesso à localização no mapa.",
       "technologies": "Website Institucional, Vercel",
       "functionalities": "Serviços, Agendamento pelo WhatsApp, Localização",
       "hosting": "Vercel",
@@ -10,7 +10,7 @@
     },
     {
       "title": "Fátima Brasil — Nail Designer",
-      "overview": "Landing page para Fátima Brasil, nail designer em Nova Caxias, com procedimentos e preços, portfólio de trabalhos, localização e chamada para agendamento.",
+      "overview": "Landing page para nail designer com catálogo de procedimentos e preços, galeria de resultados, links para o Instagram, chamadas para agendamento e integração com mapa para consulta da localização.",
       "technologies": "Landing Page, Vercel",
       "functionalities": "Procedimentos e Preços, Portfólio, Agendamento, Localização",
       "hosting": "Vercel",
@@ -74,7 +74,7 @@
   "en": [
     {
       "title": "Barbearia Rodrigo Artes",
-      "overview": "Website for Rodrigo Artes barbershop in Nova Caxias, featuring its services, modern cuts and fades, hot-towel shaves, location, and booking contact.",
+      "overview": "Single-page business website organized into services, portfolio, and location sections. It presents the barbershop's cuts and services, with calls to contact and book through WhatsApp and a map link.",
       "technologies": "Business Website, Vercel",
       "functionalities": "Services, WhatsApp Booking, Location",
       "hosting": "Vercel",
@@ -82,7 +82,7 @@
     },
     {
       "title": "Fátima Brasil — Nail Designer",
-      "overview": "Landing page for Fátima Brasil, a nail designer in Nova Caxias, with procedures and pricing, a work portfolio, location, and a booking call to action.",
+      "overview": "Nail designer landing page with a service and pricing catalog, results gallery, Instagram links, booking calls to action, and a map integration for location details.",
       "technologies": "Landing Page, Vercel",
       "functionalities": "Services and Pricing, Portfolio, Booking, Location",
       "hosting": "Vercel",
@@ -146,7 +146,7 @@
   "es": [
     {
       "title": "Barbearia Rodrigo Artes",
-      "overview": "Sitio de la barbería Rodrigo Artes, en Nova Caxias, con sus servicios, cortes modernos y degradados, barba con toalla caliente, ubicación y contacto para reservar.",
+      "overview": "Sitio institucional de una sola página, organizado en secciones de servicios, trabajos y ubicación. Presenta los cortes y servicios de la barbería, con llamadas para contactar y reservar por WhatsApp y un enlace al mapa.",
       "technologies": "Sitio Institucional, Vercel",
       "functionalities": "Servicios, Reservas por WhatsApp, Ubicación",
       "hosting": "Vercel",
@@ -154,7 +154,7 @@
     },
     {
       "title": "Fátima Brasil — Nail Designer",
-      "overview": "Landing page para Fátima Brasil, especialista en uñas en Nova Caxias, con procedimientos y precios, portafolio de trabajos, ubicación y llamada para reservar.",
+      "overview": "Landing page para especialista en uñas con catálogo de procedimientos y precios, galería de resultados, enlaces a Instagram, llamadas para reservar e integración con mapas para consultar la ubicación.",
       "technologies": "Landing Page, Vercel",
       "functionalities": "Servicios y Precios, Portafolio, Reservas, Ubicación",
       "hosting": "Vercel",
