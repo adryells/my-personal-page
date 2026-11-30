@@ -9,8 +9,12 @@ import styles from './Projects.module.css';
 interface Project {
   hidden?: boolean;
   comingSoon?: boolean;
+  previewUnavailable?: boolean;
   title: string;
   overview: string;
+  image: string;
+  imageAlt: string;
+  visualType: 'site' | 'video' | 'diagram' | 'concept';
   technologies?: string;
   functionalities?: string;
   hosting?: string;
@@ -21,6 +25,7 @@ interface Project {
 
 const FILTERS = [
   { key: 'all', match: null },
+  { key: 'Web', labelKey: 'filter_web', match: ['website', 'web', 'landing', 'react', 'vite', 'next.js'] },
   { key: 'Python', match: ['python', 'fastapi', 'django'] },
   { key: 'Java', match: ['java', 'spring'] },
   { key: 'TypeScript / React', match: ['typescript', 'react', 'vite'] },
@@ -56,10 +61,11 @@ const Projects: React.FC = () => {
       <div className={styles.container}>
         <div className={styles.pageHeader}>
           <div>
+            <p className={styles.eyebrow}>{t('projects_eyebrow')}</p>
             <h1 className={styles.title}>{t('projects')}</h1>
             <p className={styles.subtitle}>{t('projects_subtitle')}</p>
           </div>
-          <div className={styles.filterBar} role="group" aria-label="Filter projects by technology">
+          <div className={styles.filterBar} role="group" aria-label={t('filter_aria')}>
             {FILTERS.map((f) => {
               const isSelected = activeFilter === f.key;
               return (
@@ -70,7 +76,7 @@ const Projects: React.FC = () => {
                   aria-pressed={isSelected}
                   className={`${styles.filterBtn} ${isSelected ? styles.filterActive : ''}`}
                 >
-                  {f.key === 'all' ? t('filter_all') : f.key}
+                  {f.key === 'all' ? t('filter_all') : f.labelKey ? t(f.labelKey) : f.key}
                 </button>
               );
             })}
@@ -85,90 +91,101 @@ const Projects: React.FC = () => {
             const isFeatured = activeFilter === 'all' && idx === 0;
 
             return (
-              <article
-                key={p.title}
-                className={`${styles.card} ${isFeatured ? styles.featuredCard : ''} scrollReveal`}
-              >
-                <div className={styles.cardTop}>
-                  <div className={styles.cardTitleRow}>
-                    <h2 className={styles.cardTitle}>{p.title}</h2>
-                    {isFeatured && <span className={styles.featuredBadge}>{t('featured_badge')}</span>}
-                    {p.comingSoon && <span className={styles.comingSoonBadge}>{t('coming_soon_badge')}</span>}
-                  </div>
-                  <p className={styles.overview}>{p.overview}</p>
+              <article key={p.title} className={`${styles.card} scrollReveal`}>
+                <div className={styles.visualFrame}>
+                  <img
+                    className={styles.projectImage}
+                    src={p.image}
+                    alt={p.imageAlt}
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span className={styles.visualBadge}>{t(`project_visual_${p.visualType}`)}</span>
                 </div>
 
-                {techList.length > 0 && (
-                  <div className={styles.techList} aria-label={t('usedTech')}>
-                    {techList.map((tech) => (
-                      <span key={tech} className={styles.techPill}>
-                        {tech}
-                      </span>
-                    ))}
+                <div className={styles.cardContent}>
+                  <div className={styles.cardTop}>
+                    <div className={styles.cardTitleRow}>
+                      <h2 className={styles.cardTitle}>{p.title}</h2>
+                      {isFeatured && <span className={styles.featuredBadge}>{t('featured_badge')}</span>}
+                      {p.comingSoon && <span className={styles.comingSoonBadge}>{t('coming_soon_badge')}</span>}
+                      {p.previewUnavailable && <span className={styles.offlineBadge}>{t('preview_unavailable_badge')}</span>}
+                    </div>
+                    <p className={styles.overview}>{p.overview}</p>
                   </div>
-                )}
 
-                <div className={styles.metaList}>
-                  {p.functionalities && (
-                    <div className={styles.metaItem}>
-                      <FiLayers size={14} aria-hidden="true" />
-                      <span>
-                        <strong>{t('functionalities')}:</strong> {p.functionalities}
-                      </span>
+                  {techList.length > 0 && (
+                    <div className={styles.techList} aria-label={t('usedTech')}>
+                      {techList.map((tech) => (
+                        <span key={tech} className={styles.techPill}>
+                          {tech}
+                        </span>
+                      ))}
                     </div>
                   )}
-                  {p.hosting && (
-                    <div className={styles.metaItem}>
-                      <FiServer size={14} aria-hidden="true" />
-                      <span>
-                        <strong>{t('hosting')}:</strong> {p.hosting}
-                      </span>
-                    </div>
-                  )}
-                  {p.contributors && p.contributors.length > 0 && (
-                    <div className={styles.metaItem}>
-                      <FiUsers size={14} aria-hidden="true" />
-                      <span>
-                        <strong>{t('contributors')}:</strong>{' '}
-                        {p.contributors.map((c, i) => (
-                          <span key={c.name}>
-                            <a href={c.url} target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>
-                              {c.name}
-                            </a>
-                            {i < p.contributors!.length - 1 && ', '}
-                          </span>
-                        ))}
-                      </span>
+
+                  <div className={styles.metaList}>
+                    {p.functionalities && (
+                      <div className={styles.metaItem}>
+                        <FiLayers size={14} aria-hidden="true" />
+                        <span>
+                          <strong>{t('functionalities')}:</strong> {p.functionalities}
+                        </span>
+                      </div>
+                    )}
+                    {p.hosting && (
+                      <div className={styles.metaItem}>
+                        <FiServer size={14} aria-hidden="true" />
+                        <span>
+                          <strong>{t('hosting')}:</strong> {p.hosting}
+                        </span>
+                      </div>
+                    )}
+                    {p.contributors && p.contributors.length > 0 && (
+                      <div className={styles.metaItem}>
+                        <FiUsers size={14} aria-hidden="true" />
+                        <span>
+                          <strong>{t('contributors')}:</strong>{' '}
+                          {p.contributors.map((c, i) => (
+                            <span key={c.name}>
+                              <a href={c.url} target="_blank" rel="noopener noreferrer" className={styles.inlineLink}>
+                                {c.name}
+                              </a>
+                              {i < p.contributors!.length - 1 && ', '}
+                            </span>
+                          ))}
+                        </span>
+                      </div>
+                    )}
+                  </div>
+
+                  {(p.projectLink || p.codeLink) && (
+                    <div className={styles.cardActions}>
+                      {p.projectLink && (
+                        <a
+                          href={p.projectLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={styles.actionPrimary}
+                        >
+                          <FiExternalLink size={15} aria-hidden="true" />
+                          <span>{t('projectLink')}</span>
+                        </a>
+                      )}
+                      {p.codeLink && (
+                        <a
+                          href={p.codeLink}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className={styles.actionSecondary}
+                        >
+                          <FaGithub size={15} aria-hidden="true" />
+                          <span>{t('codeLink')}</span>
+                        </a>
+                      )}
                     </div>
                   )}
                 </div>
-
-                {(p.projectLink || p.codeLink) && (
-                  <div className={styles.cardActions}>
-                    {p.projectLink && (
-                      <a
-                        href={p.projectLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.actionPrimary}
-                      >
-                        <FiExternalLink size={15} aria-hidden="true" />
-                        <span>{t('projectLink')}</span>
-                      </a>
-                    )}
-                    {p.codeLink && (
-                      <a
-                        href={p.codeLink}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className={styles.actionSecondary}
-                      >
-                        <FaGithub size={15} aria-hidden="true" />
-                        <span>{t('codeLink')}</span>
-                      </a>
-                    )}
-                  </div>
-                )}
               </article>
             );
           })}

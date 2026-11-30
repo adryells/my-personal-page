@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="40" x2="1320" y2="850" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101326"/>
+      <stop offset="1" stop-color="#32204E"/>
+    </linearGradient>
+    <linearGradient id="poster1" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="poster2" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F9A8D4"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="poster3" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FDBA74"/>
+      <stop offset="1" stop-color="#EF4444"/>
+    </linearGradient>
+    <filter id="shadow" x="40" y="30" width="1360" height="860" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+  </defs>
+  <rect width="1440" height="900" rx="32" fill="url(#bg)"/>
+  <circle cx="1240" cy="70" r="170" fill="#8B5CF6" opacity=".14"/>
+  <circle cx="100" cy="820" r="210" fill="#22D3EE" opacity=".1"/>
+  <rect x="72" y="94" width="1296" height="730" rx="25" fill="#070A16" opacity=".28" filter="url(#shadow)"/>
+  <rect x="90" y="90" width="1260" height="720" rx="24" fill="#F8FAFC"/>
+  <path d="M114 90h1212a24 24 0 0 1 24 24v58H90v-58a24 24 0 0 1 24-24Z" fill="#111827"/>
+  <circle cx="122" cy="125" r="7" fill="#FB7185"/>
+  <circle cx="148" cy="125" r="7" fill="#FBBF24"/>
+  <circle cx="174" cy="125" r="7" fill="#34D399"/>
+  <rect x="468" y="108" width="500" height="34" rx="10" fill="#20283A"/>
+  <text x="718" y="131" fill="#CBD5E1" font-family="Arial,sans-serif" font-size="14" text-anchor="middle">tfa · time to finish an anime</text>
+  <rect x="90" y="172" width="242" height="638" fill="#F1F5F9"/>
+  <text x="122" y="221" fill="#111827" font-family="Arial,sans-serif" font-size="26" font-weight="700">TFA</text>
+  <text x="122" y="246" fill="#64748B" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">WATCH TIME PLANNER</text>
+  <rect x="112" y="283" width="198" height="42" rx="10" fill="#E0E7FF"/>
+  <circle cx="136" cy="304" r="7" fill="#6366F1"/>
+  <text x="154" y="309" fill="#3730A3" font-family="Arial,sans-serif" font-size="15" font-weight="700">My library</text>
+  <text x="130" y="369" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Watching</text>
+  <text x="130" y="416" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Plan to watch</text>
+  <text x="130" y="463" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Completed</text>
+  <line x1="112" y1="495" x2="310" y2="495" stroke="#CBD5E1"/>
+  <text x="122" y="535" fill="#94A3B8" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">FILTER LIBRARY</text>
+  <rect x="112" y="555" width="198" height="38" rx="9" fill="#FFF" stroke="#CBD5E1"/>
+  <text x="128" y="579" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Search titles</text>
+  <text x="370" y="224" fill="#0F172A" font-family="Arial,sans-serif" font-size="28" font-weight="700">Your watch list</text>
+  <text x="370" y="253" fill="#64748B" font-family="Arial,sans-serif" font-size="15">Track progress and estimate the time left in your series.</text>
+  <rect x="1178" y="202" width="136" height="42" rx="11" fill="#4F46E5"/>
+  <text x="1246" y="228" fill="#FFF" font-family="Arial,sans-serif" font-size="14" font-weight="700" text-anchor="middle">＋ Add title</text>
+  <rect x="370" y="286" width="294" height="444" rx="17" fill="#FFF" stroke="#E2E8F0"/>
+  <rect x="388" y="304" width="258" height="183" rx="12" fill="url(#poster1)"/>
+  <circle cx="516" cy="398" r="52" fill="#E0F2FE" opacity=".6"/>
+  <path d="M476 440 516 347l40 93" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity=".85"/>
+  <rect x="402" y="321" width="97" height="24" rx="12" fill="#0F172A" opacity=".76"/>
+  <text x="450" y="337" fill="#FFF" font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="1">NOW WATCHING</text>
+  <text x="406" y="523" fill="#111827" font-family="Arial,sans-serif" font-size="19" font-weight="700">Series in progress</text>
+  <text x="406" y="549" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Episode progress</text>
+  <rect x="406" y="566" width="222" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="406" y="566" width="132" height="8" rx="4" fill="#6366F1"/>
+  <text x="406" y="613" fill="#475569" font-family="Arial,sans-serif" font-size="13">Estimated watch time</text>
+  <text x="406" y="657" fill="#111827" font-family="Arial,sans-serif" font-size="25" font-weight="700">—</text>
+  <text x="438" y="657" fill="#64748B" font-family="Arial,sans-serif" font-size="13">remaining</text>
+  <rect x="686" y="286" width="294" height="444" rx="17" fill="#FFF" stroke="#E2E8F0"/>
+  <rect x="704" y="304" width="258" height="183" rx="12" fill="url(#poster2)"/>
+  <path d="M704 443c54-49 93-39 131-77 42-43 85-40 127-2v123H704Z" fill="#312E81" opacity=".48"/>
+  <circle cx="898" cy="349" r="29" fill="#FEF3C7" opacity=".9"/>
+  <text x="722" y="523" fill="#111827" font-family="Arial,sans-serif" font-size="19" font-weight="700">Series on your list</text>
+  <text x="722" y="549" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Ready when you are</text>
+  <rect x="722" y="566" width="222" height="8" rx="4" fill="#E2E8F0"/>
+  <text x="722" y="613" fill="#475569" font-family="Arial,sans-serif" font-size="13">Estimated watch time</text>
+  <text x="722" y="657" fill="#111827" font-family="Arial,sans-serif" font-size="25" font-weight="700">—</text>
+  <text x="754" y="657" fill="#64748B" font-family="Arial,sans-serif" font-size="13">total</text>
+  <rect x="1002" y="286" width="294" height="444" rx="17" fill="#FFF" stroke="#E2E8F0"/>
+  <rect x="1020" y="304" width="258" height="183" rx="12" fill="url(#poster3)"/>
+  <path d="M1020 440c48-57 92-69 138-31s72 43 120-4v82h-258Z" fill="#7F1D1D" opacity=".35"/>
+  <path d="M1095 384h108" stroke="#FFF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+  <text x="1038" y="523" fill="#111827" font-family="Arial,sans-serif" font-size="19" font-weight="700">Series in library</text>
+  <text x="1038" y="549" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Your next marathon</text>
+  <rect x="1038" y="566" width="222" height="8" rx="4" fill="#E2E8F0"/>
+  <text x="1038" y="613" fill="#475569" font-family="Arial,sans-serif" font-size="13">Estimated watch time</text>
+  <text x="1038" y="657" fill="#111827" font-family="Arial,sans-serif" font-size="25" font-weight="700">—</text>
+  <text x="1070" y="657" fill="#64748B" font-family="Arial,sans-serif" font-size="13">total</text>
+  <rect x="90" y="750" width="164" height="32" rx="16" fill="#7C3AED"/>
+  <text x="172" y="771" fill="#FFF" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">CONCEPT PREVIEW</text>
+</svg>

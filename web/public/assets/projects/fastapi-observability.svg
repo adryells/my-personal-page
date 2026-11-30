@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="0" x2="1380" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101525"/>
+      <stop offset="1" stop-color="#18233A"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1B263C"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="900" rx="32" fill="url(#bg)"/>
+  <circle cx="1230" cy="20" r="240" fill="#8B5CF6" opacity=".08"/>
+  <circle cx="92" cy="850" r="210" fill="#14B8A6" opacity=".08"/>
+  <text x="86" y="104" fill="#A5B4FC" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">DISTRIBUTED SYSTEMS LABS</text>
+  <text x="86" y="158" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="36" font-weight="700">FastAPI · OpenTelemetry</text>
+  <text x="86" y="192" fill="#94A3B8" font-family="Arial,sans-serif" font-size="17">Instrumentation pipeline for traces, metrics, and logs</text>
+  <rect x="86" y="250" width="276" height="390" rx="22" fill="url(#panel)" stroke="#334155"/>
+  <rect x="112" y="280" width="50" height="50" rx="14" fill="#059669" opacity=".2"/>
+  <path d="M129 290h17l10 10v16l-10 10h-17l-10-10v-16Z" stroke="#34D399" stroke-width="3"/>
+  <text x="112" y="376" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="23" font-weight="700">FastAPI service</text>
+  <text x="112" y="409" fill="#94A3B8" font-family="Arial,sans-serif" font-size="15">Instrumented application</text>
+  <rect x="112" y="446" width="224" height="47" rx="11" fill="#0B1220" stroke="#334155"/>
+  <circle cx="132" cy="470" r="5" fill="#34D399"/>
+  <text x="148" y="475" fill="#CBD5E1" font-family="monospace" font-size="14">HTTP request</text>
+  <rect x="112" y="507" width="224" height="47" rx="11" fill="#0B1220" stroke="#334155"/>
+  <circle cx="132" cy="531" r="5" fill="#60A5FA"/>
+  <text x="148" y="536" fill="#CBD5E1" font-family="monospace" font-size="14">OTel SDK</text>
+  <text x="112" y="598" fill="#64748B" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">PYTHON · ASGI · OTLP</text>
+  <path d="M374 445h86" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+  <path d="m448 434 15 11-15 11" stroke="#64748B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="480" y="304" width="366" height="280" rx="22" fill="url(#panel)" stroke="#334155"/>
+  <rect x="508" y="334" width="50" height="50" rx="14" fill="#6366F1" opacity=".2"/>
+  <path d="M521 352h24M521 360h24M521 368h15" stroke="#A5B4FC" stroke-width="3" stroke-linecap="round"/>
+  <text x="508" y="430" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="23" font-weight="700">OpenTelemetry</text>
+  <text x="508" y="460" fill="#94A3B8" font-family="Arial,sans-serif" font-size="15">Collect · process · export</text>
+  <rect x="508" y="492" width="142" height="43" rx="10" fill="#0B1220" stroke="#334155"/>
+  <text x="579" y="519" fill="#C7D2FE" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">TRACES</text>
+  <rect x="665" y="492" width="142" height="43" rx="10" fill="#0B1220" stroke="#334155"/>
+  <text x="736" y="519" fill="#C7D2FE" font-family="Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">METRICS + LOGS</text>
+  <path d="M858 445h82" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+  <path d="m928 434 15 11-15 11" stroke="#64748B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="964" y="250" width="390" height="390" rx="22" fill="url(#panel)" stroke="#334155"/>
+  <text x="994" y="292" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="19" font-weight="700">Observability stack</text>
+  <text x="994" y="320" fill="#64748B" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.5">SIGNALS FROM ONE PIPELINE</text>
+  <rect x="994" y="351" width="330" height="104" rx="14" fill="#0B1220" stroke="#334155"/>
+  <circle cx="1020" cy="378" r="6" fill="#F97316"/>
+  <text x="1040" y="383" fill="#E2E8F0" font-family="Arial,sans-serif" font-size="14" font-weight="700">Prometheus · metrics</text>
+  <path d="M1013 424c22-16 35-4 52-14 18-11 31-2 48-18 13-12 26-4 41-10 19-8 35 5 52-8 17-12 28-9 47-16" stroke="#FB923C" stroke-width="3" stroke-linecap="round"/>
+  <rect x="994" y="474" width="330" height="104" rx="14" fill="#0B1220" stroke="#334155"/>
+  <circle cx="1020" cy="501" r="6" fill="#F97316"/>
+  <text x="1040" y="506" fill="#E2E8F0" font-family="Arial,sans-serif" font-size="14" font-weight="700">Grafana · dashboards</text>
+  <rect x="1014" y="531" width="11" height="25" rx="4" fill="#6366F1"/>
+  <rect x="1033" y="519" width="11" height="37" rx="4" fill="#818CF8"/>
+  <rect x="1052" y="526" width="11" height="30" rx="4" fill="#A5B4FC"/>
+  <rect x="1071" y="513" width="11" height="43" rx="4" fill="#6366F1"/>
+  <rect x="1090" y="521" width="11" height="35" rx="4" fill="#818CF8"/>
+  <rect x="1124" y="530" width="153" height="24" rx="12" fill="#1E293B"/>
+  <text x="1200" y="547" fill="#94A3B8" font-family="Arial,sans-serif" font-size="11" text-anchor="middle">TRACE · METRIC · LOG</text>
+  <rect x="86" y="712" width="1268" height="1" fill="#334155"/>
+  <rect x="86" y="748" width="188" height="34" rx="17" fill="#4338CA" opacity=".9"/>
+  <text x="180" y="770" fill="#EEF2FF" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" letter-spacing="1">ARCHITECTURE VISUAL</text>
+  <text x="300" y="770" fill="#64748B" font-family="Arial,sans-serif" font-size="13">Illustrative view of the repository's observability components</text>
+</svg>

@@ -2,6 +2,9 @@
   "pt": [
     {
       "title": "Barbearia Rodrigo Artes",
+      "image": "/assets/projects/barbearia-rodrigo-artes.png",
+      "imageAlt": "Captura da página inicial da Barbearia Rodrigo Artes, com chamada para agendar e portfólio de cortes.",
+      "visualType": "site",
       "overview": "Site institucional de página única organizado em seções de serviços, trabalhos e localização. Apresenta cortes e serviços de barbearia, com chamadas para contato e agendamento pelo WhatsApp e acesso à localização no mapa.",
       "technologies": "Website Institucional, Vercel",
       "functionalities": "Serviços, Agendamento pelo WhatsApp, Localização",
@@ -10,6 +13,9 @@
     },
     {
       "title": "Fátima Brasil — Nail Designer",
+      "image": "/assets/projects/fatima-brasil.png",
+      "imageAlt": "Captura da página inicial de Fátima Brasil, com catálogo de serviços e resultados de nail art.",
+      "visualType": "site",
       "overview": "Landing page para nail designer com catálogo de procedimentos e preços, galeria de resultados, links para o Instagram, chamadas para agendamento e integração com mapa para consulta da localização.",
       "technologies": "Landing Page, Vercel",
       "functionalities": "Procedimentos e Preços, Portfólio, Agendamento, Localização",
@@ -18,6 +24,9 @@
     },
     {
       "title": "Personal Page",
+      "image": "/assets/projects/personal-page.png",
+      "imageAlt": "Captura da página inicial do portfólio pessoal de Adryell.",
+      "visualType": "site",
       "overview": "Site pessoal e portfólio desenvolvido com Vite, React e TypeScript, integrado a backend em Java (Spring Boot) e PostgreSQL. Conta com suporte multilíngue (PT/EN/ES), tema claro/escuro adaptativo, transições nativas entre rotas e deploy automatizado.",
       "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
       "functionalities": "Design Responsivo, i18n, Dark/Light Mode, Portfólio & Currículo",
@@ -25,11 +34,17 @@
       "projectLink": "https://www.adryell.com",
       "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
-        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+        {
+          "name": "João Arthur Weber",
+          "url": "https://github.com/UdyWeber"
+        }
       ]
     },
     {
       "title": "Algoritmo Tricolor",
+      "image": "/assets/projects/algoritmo-tricolor.png",
+      "imageAlt": "Captura da seção de artigos e análises do portal Algoritmo Tricolor.",
+      "visualType": "site",
       "overview": "Desenvolvimento e gestão técnica do portal oficial do canal Algoritmo Tricolor em produção, focado em performance, experiência do usuário e manutenção contínua da plataforma web.",
       "technologies": "TypeScript, React, Next.js, Vercel",
       "functionalities": "Portal em Produção, Gestão Técnica, Alta Disponibilidade",
@@ -37,15 +52,21 @@
       "projectLink": "https://algoritmotricolor.com.br/"
     },
     {
-      "comingSoon": true,
       "title": "Rumo",
-      "overview": "Produto web em fase final de preparação para lançamento comercial. Desenvolvido com arquitetura moderna em TypeScript e deploy contínuo.",
+      "image": "/assets/projects/rumo-product.png",
+      "imageAlt": "Captura da página oficial do Rumo, mostrando a organização em quatro áreas e uma prévia do app.",
+      "visualType": "site",
+      "overview": "Aplicação web de organização pessoal com painéis de Hoje, Rotina, Projetos e Biblioteca. Reúne planejamento diário e semanal, metas, ações e revisão de progresso, com sincronização entre dispositivos e suporte offline.",
       "technologies": "TypeScript, React, Vite, Vercel",
-      "functionalities": "Produto SaaS em Lançamento",
-      "hosting": "Vercel"
+      "functionalities": "Hoje, Rotina, Projetos e Metas, Biblioteca, Sincronização",
+      "hosting": "Vercel",
+      "projectLink": "https://deslabirintando.vercel.app/"
     },
     {
       "title": "FastAPI Distributed Systems & Observability Labs",
+      "image": "/assets/projects/fastapi-observability.svg",
+      "imageAlt": "Diagrama ilustrativo do fluxo FastAPI, OpenTelemetry, Prometheus e Grafana.",
+      "visualType": "diagram",
       "overview": "Conjunto de laboratórios de arquitetura backend em Python explorando microsserviços com FastAPI, mensageria assíncrona (RabbitMQ e Kafka), cache e filas com Redis, persistência em MongoDB e observabilidade completa com OpenTelemetry, Prometheus e Grafana.",
       "technologies": "Python, FastAPI, OpenTelemetry, Grafana, Prometheus, RabbitMQ, Kafka, Redis, MongoDB",
       "functionalities": "Tracing & Métricas, Mensageria Assíncrona, Microsserviços, Cache & Filas",
@@ -53,27 +74,39 @@
     },
     {
       "title": "TFA — Time to Finish an Anime",
+      "image": "/assets/projects/tfa-concept.svg",
+      "imageAlt": "Prévia conceitual de um painel para acompanhar séries, progresso e estimativa de tempo de anime.",
+      "visualType": "concept",
       "overview": "Aplicação web containerizada desenvolvida para calcular estimativas e acompanhar o progresso de séries e animes, combinando API assíncrona em FastAPI com cache e persistência em PostgreSQL.",
       "technologies": "Python, FastAPI, GraphQL, SQLAlchemy, PostgreSQL, Vite, React, TypeScript, Docker, Caddy",
       "functionalities": "Arquitetura Assíncrona, API GraphQL, Design Responsivo",
       "hosting": "Vercel",
-      "projectLink": "https://timefinishanime.vercel.app/",
+      "previewUnavailable": true,
       "codeLink": "https://github.com/adryells/tfa"
     },
     {
       "title": "Github Followers Manager",
+      "image": "/assets/projects/github-followers-concept.svg",
+      "imageAlt": "Mockup conceitual de uma interface desktop para acompanhar seguidores e unfollowers do GitHub.",
+      "visualType": "concept",
       "overview": "Aplicação desktop desenvolvida em Java para gerenciar seguidores no GitHub de forma eficiente, permitindo visualizar, filtrar e acompanhar novos seguidores e unfollowers via integração com a GitHub API.",
       "technologies": "Java, Swing, GitHub API, SQLite",
       "functionalities": "Integração com API Externa, Filtros Locais, Persistência SQLite",
       "codeLink": "https://github.com/adryells/github-followers-manager",
       "contributors": [
-        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+        {
+          "name": "João Arthur Weber",
+          "url": "https://github.com/UdyWeber"
+        }
       ]
     }
   ],
   "en": [
     {
       "title": "Barbearia Rodrigo Artes",
+      "image": "/assets/projects/barbearia-rodrigo-artes.png",
+      "imageAlt": "Screenshot of the Barbearia Rodrigo Artes homepage, showing its booking call to action and haircut portfolio.",
+      "visualType": "site",
       "overview": "Single-page business website organized into services, portfolio, and location sections. It presents the barbershop's cuts and services, with calls to contact and book through WhatsApp and a map link.",
       "technologies": "Business Website, Vercel",
       "functionalities": "Services, WhatsApp Booking, Location",
@@ -82,6 +115,9 @@
     },
     {
       "title": "Fátima Brasil — Nail Designer",
+      "image": "/assets/projects/fatima-brasil.png",
+      "imageAlt": "Screenshot of the Fátima Brasil homepage, with its service catalog and nail art results.",
+      "visualType": "site",
       "overview": "Nail designer landing page with a service and pricing catalog, results gallery, Instagram links, booking calls to action, and a map integration for location details.",
       "technologies": "Landing Page, Vercel",
       "functionalities": "Services and Pricing, Portfolio, Booking, Location",
@@ -90,6 +126,9 @@
     },
     {
       "title": "Personal Page",
+      "image": "/assets/projects/personal-page.png",
+      "imageAlt": "Screenshot of Adryell personal portfolio homepage.",
+      "visualType": "site",
       "overview": "Personal website and portfolio built with Vite, React, and TypeScript, paired with a Java (Spring Boot) and PostgreSQL backend. Features multi-language support (PT/EN/ES), adaptive light/dark theme, native view transitions, and automated deployment.",
       "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
       "functionalities": "Responsive Design, i18n, Dark/Light Mode, Portfolio & Resume",
@@ -97,11 +136,17 @@
       "projectLink": "https://www.adryell.com",
       "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
-        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+        {
+          "name": "João Arthur Weber",
+          "url": "https://github.com/UdyWeber"
+        }
       ]
     },
     {
       "title": "Algoritmo Tricolor",
+      "image": "/assets/projects/algoritmo-tricolor.png",
+      "imageAlt": "Screenshot of the articles and analysis section of the Algoritmo Tricolor portal.",
+      "visualType": "site",
       "overview": "Development and technical management of the official production web platform for the Algoritmo Tricolor channel, focused on performance, user experience, and ongoing platform reliability.",
       "technologies": "TypeScript, React, Next.js, Vercel",
       "functionalities": "Production Web Platform, Technical Management, High Availability",
@@ -109,15 +154,21 @@
       "projectLink": "https://algoritmotricolor.com.br/"
     },
     {
-      "comingSoon": true,
       "title": "Rumo",
-      "overview": "Web product in final preparation for commercial launch. Built with a modern TypeScript architecture and continuous deployment.",
+      "image": "/assets/projects/rumo-product.png",
+      "imageAlt": "Screenshot of Rumo’s official site, showing its four workspaces and an app preview.",
+      "visualType": "site",
+      "overview": "Personal organization web app with Today, Routine, Projects, and Library views. It brings daily and weekly planning, goals, actions, and progress review together, with cross-device sync and offline support.",
       "technologies": "TypeScript, React, Vite, Vercel",
-      "functionalities": "Upcoming SaaS Product",
-      "hosting": "Vercel"
+      "functionalities": "Today, Routine, Projects and Goals, Library, Sync",
+      "hosting": "Vercel",
+      "projectLink": "https://deslabirintando.vercel.app/"
     },
     {
       "title": "FastAPI Distributed Systems & Observability Labs",
+      "image": "/assets/projects/fastapi-observability.svg",
+      "imageAlt": "Illustrative diagram of the FastAPI, OpenTelemetry, Prometheus, and Grafana pipeline.",
+      "visualType": "diagram",
       "overview": "Collection of Python backend architecture labs exploring FastAPI microservices, asynchronous messaging (RabbitMQ and Kafka), Redis caching and queues, MongoDB persistence, and full observability with OpenTelemetry, Prometheus, and Grafana.",
       "technologies": "Python, FastAPI, OpenTelemetry, Grafana, Prometheus, RabbitMQ, Kafka, Redis, MongoDB",
       "functionalities": "Tracing & Metrics, Async Messaging, Microservices, Caching & Queues",
@@ -125,27 +176,39 @@
     },
     {
       "title": "TFA — Time to Finish an Anime",
+      "image": "/assets/projects/tfa-concept.svg",
+      "imageAlt": "Concept preview of a dashboard for tracking series, watch progress, and anime viewing time estimates.",
+      "visualType": "concept",
       "overview": "Containerized web application built to calculate time estimates and track watch progress, combining an asynchronous FastAPI backend with caching and PostgreSQL persistence.",
       "technologies": "Python, FastAPI, GraphQL, SQLAlchemy, PostgreSQL, Vite, React, TypeScript, Docker, Caddy",
       "functionalities": "Async Architecture, GraphQL API, Responsive Design",
       "hosting": "Vercel",
-      "projectLink": "https://timefinishanime.vercel.app/",
+      "previewUnavailable": true,
       "codeLink": "https://github.com/adryells/tfa"
     },
     {
       "title": "Github Followers Manager",
+      "image": "/assets/projects/github-followers-concept.svg",
+      "imageAlt": "Concept mockup of a desktop interface for tracking GitHub followers and unfollowers.",
+      "visualType": "concept",
       "overview": "Desktop application built in Java to manage GitHub followers efficiently, enabling users to inspect, filter, and track new followers and unfollowers through the GitHub API.",
       "technologies": "Java, Swing, GitHub API, SQLite",
       "functionalities": "External API Integration, Local Filtering, SQLite Persistence",
       "codeLink": "https://github.com/adryells/github-followers-manager",
       "contributors": [
-        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+        {
+          "name": "João Arthur Weber",
+          "url": "https://github.com/UdyWeber"
+        }
       ]
     }
   ],
   "es": [
     {
       "title": "Barbearia Rodrigo Artes",
+      "image": "/assets/projects/barbearia-rodrigo-artes.png",
+      "imageAlt": "Captura de la página inicial de Barbearia Rodrigo Artes, con llamada para reservar y portafolio de cortes.",
+      "visualType": "site",
       "overview": "Sitio institucional de una sola página, organizado en secciones de servicios, trabajos y ubicación. Presenta los cortes y servicios de la barbería, con llamadas para contactar y reservar por WhatsApp y un enlace al mapa.",
       "technologies": "Sitio Institucional, Vercel",
       "functionalities": "Servicios, Reservas por WhatsApp, Ubicación",
@@ -154,6 +217,9 @@
     },
     {
       "title": "Fátima Brasil — Nail Designer",
+      "image": "/assets/projects/fatima-brasil.png",
+      "imageAlt": "Captura de la página inicial de Fátima Brasil, con catálogo de servicios y resultados de nail art.",
+      "visualType": "site",
       "overview": "Landing page para especialista en uñas con catálogo de procedimientos y precios, galería de resultados, enlaces a Instagram, llamadas para reservar e integración con mapas para consultar la ubicación.",
       "technologies": "Landing Page, Vercel",
       "functionalities": "Servicios y Precios, Portafolio, Reservas, Ubicación",
@@ -162,6 +228,9 @@
     },
     {
       "title": "Página Personal",
+      "image": "/assets/projects/personal-page.png",
+      "imageAlt": "Captura de la página inicial del portafolio personal de Adryell.",
+      "visualType": "site",
       "overview": "Sitio personal y portafolio desarrollado con Vite, React y TypeScript, integrado con backend en Java (Spring Boot) y PostgreSQL. Incluye soporte multiidioma (PT/EN/ES), tema claro/oscuro adaptativo, transiciones nativas y despliegue automatizado.",
       "technologies": "Vite, React, TypeScript, Java (Spring Boot), Docker, PostgreSQL",
       "functionalities": "Diseño Responsivo, i18n, Modo Claro/Oscuro, Portafolio y Currículum",
@@ -169,11 +238,17 @@
       "projectLink": "https://www.adryell.com",
       "codeLink": "https://github.com/adryells/my-personal-page",
       "contributors": [
-        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+        {
+          "name": "João Arthur Weber",
+          "url": "https://github.com/UdyWeber"
+        }
       ]
     },
     {
       "title": "Algoritmo Tricolor",
+      "image": "/assets/projects/algoritmo-tricolor.png",
+      "imageAlt": "Captura de la sección de artículos y análisis del portal Algoritmo Tricolor.",
+      "visualType": "site",
       "overview": "Desarrollo y gestión técnica de la plataforma web oficial en producción del canal Algoritmo Tricolor, enfocada en rendimiento, experiencia de usuario y confiabilidad continua.",
       "technologies": "TypeScript, React, Next.js, Vercel",
       "functionalities": "Plataforma en Producción, Gestión Técnica, Alta Disponibilidad",
@@ -181,15 +256,21 @@
       "projectLink": "https://algoritmotricolor.com.br/"
     },
     {
-      "comingSoon": true,
       "title": "Rumo",
-      "overview": "Producto web en fase final de preparación para lanzamiento comercial. Desarrollado con arquitectura moderna en TypeScript y despliegue continuo.",
+      "image": "/assets/projects/rumo-product.png",
+      "imageAlt": "Captura del sitio oficial de Rumo, con sus cuatro espacios y una vista previa de la aplicación.",
+      "visualType": "site",
+      "overview": "Aplicación web de organización personal con paneles de Hoy, Rutina, Proyectos y Biblioteca. Reúne planificación diaria y semanal, metas, acciones y revisión del progreso, con sincronización entre dispositivos y soporte sin conexión.",
       "technologies": "TypeScript, React, Vite, Vercel",
-      "functionalities": "Próximo Producto SaaS",
-      "hosting": "Vercel"
+      "functionalities": "Hoy, Rutina, Proyectos y Metas, Biblioteca, Sincronización",
+      "hosting": "Vercel",
+      "projectLink": "https://deslabirintando.vercel.app/"
     },
     {
       "title": "FastAPI Distributed Systems & Observability Labs",
+      "image": "/assets/projects/fastapi-observability.svg",
+      "imageAlt": "Diagrama ilustrativo del flujo de FastAPI, OpenTelemetry, Prometheus y Grafana.",
+      "visualType": "diagram",
       "overview": "Conjunto de laboratorios de arquitectura backend en Python explorando microservicios con FastAPI, mensajería asíncrona (RabbitMQ y Kafka), caché y colas con Redis, persistencia en MongoDB y observabilidad completa con OpenTelemetry, Prometheus y Grafana.",
       "technologies": "Python, FastAPI, OpenTelemetry, Grafana, Prometheus, RabbitMQ, Kafka, Redis, MongoDB",
       "functionalities": "Tracing y Métricas, Mensajería Asíncrona, Microservicios, Caché y Colas",
@@ -197,21 +278,30 @@
     },
     {
       "title": "TFA — Time to Finish an Anime",
+      "image": "/assets/projects/tfa-concept.svg",
+      "imageAlt": "Vista conceptual de un panel para seguir series, progreso y estimaciones de tiempo de anime.",
+      "visualType": "concept",
       "overview": "Aplicación web en contenedores diseñada para calcular estimaciones de tiempo y seguir el progreso de series y animes, combinando una API asíncrona en FastAPI con caché y persistencia en PostgreSQL.",
       "technologies": "Python, FastAPI, GraphQL, SQLAlchemy, PostgreSQL, Vite, React, TypeScript, Docker, Caddy",
       "functionalities": "Arquitectura Asíncrona, API GraphQL, Diseño Responsivo",
       "hosting": "Vercel",
-      "projectLink": "https://timefinishanime.vercel.app/",
+      "previewUnavailable": true,
       "codeLink": "https://github.com/adryells/tfa"
     },
     {
       "title": "Gestor de Seguidores de Github",
+      "image": "/assets/projects/github-followers-concept.svg",
+      "imageAlt": "Mockup conceptual de una interfaz de escritorio para seguir seguidores y unfollowers de GitHub.",
+      "visualType": "concept",
       "overview": "Aplicación de escritorio desarrollada en Java para gestionar seguidores en GitHub de manera eficiente, permitiendo visualizar, filtrar y seguir nuevos seguidores y unfollowers mediante la API de GitHub.",
       "technologies": "Java, Swing, GitHub API, SQLite",
       "functionalities": "Integración con API Externa, Filtros Locales, Persistencia SQLite",
       "codeLink": "https://github.com/adryells/github-followers-manager",
       "contributors": [
-        { "name": "João Arthur Weber", "url": "https://github.com/UdyWeber" }
+        {
+          "name": "João Arthur Weber",
+          "url": "https://github.com/UdyWeber"
+        }
       ]
     }
   ]
