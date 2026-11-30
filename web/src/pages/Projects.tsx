@@ -23,7 +23,13 @@ interface Project {
   contributors?: Array<{ name: string; url: string }>;
 }
 
-const FILTERS = [
+interface ProjectFilter {
+  key: string;
+  labelKey?: string;
+  match: readonly string[] | null;
+}
+
+const FILTERS: ProjectFilter[] = [
   { key: 'all', match: null },
   { key: 'Web', labelKey: 'filter_web', match: ['website', 'web', 'landing', 'react', 'vite', 'next.js'] },
   { key: 'Python', match: ['python', 'fastapi', 'django'] },
@@ -43,10 +49,11 @@ const Projects: React.FC = () => {
   const filteredProjects = useMemo(() => {
     if (activeFilter === 'all') return projects;
     const filterObj = FILTERS.find((f) => f.key === activeFilter);
-    if (!filterObj || !filterObj.match) return projects;
+    if (!filterObj || filterObj.match === null) return projects;
+    const matches = filterObj.match;
     return projects.filter((p) => {
       const tech = (p.technologies || '').toLowerCase();
-      return filterObj.match!.some((kw) => tech.includes(kw));
+      return matches.some((kw) => tech.includes(kw));
     });
   }, [projects, activeFilter]);
 
