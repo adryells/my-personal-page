@@ -106,15 +106,26 @@ const Home = () => {
 
       <div className={styles.page}>
         {/* Hero Section */}
-        <section className={styles.hero}>
+        <section className={`horizon ${styles.hero}`}>
+          <div className="landscape" aria-hidden="true" />
           <div className={styles.heroContent}>
-            <div className={styles.statusBadge}>
-              <span className={styles.statusDot} aria-hidden="true" />
-              <span>{t('availability_badge')}</span>
+            <div className={styles.identity}>
+              <img
+                src="/assets/pp/paulo-2b.jpg"
+                srcSet="/assets/pp/paulo-2b.webp 1x, /assets/pp/paulo-2b.jpg 2x"
+                alt="Paulo Adryell"
+                className={styles.profileImage}
+                width="96"
+                height="96"
+              />
+              <div className={styles.statusBadge}>
+                <span className={styles.statusDot} aria-hidden="true" />
+                <span>{t('availability_badge')}</span>
+              </div>
             </div>
 
             <h1 className={styles.heroTitle}>Paulo Adryell</h1>
-            <p className={styles.heroRole}>{t('profession')}</p>
+            <p className={styles.heroRole}>{t('hero_specialty')}</p>
             <p className={styles.heroTagline}>{t('hero_tagline')}</p>
 
             <div className={styles.ctaRow}>
@@ -139,15 +150,6 @@ const Home = () => {
                 <FiFileText size={16} aria-hidden="true" />
                 <span>{t('resume')}</span>
               </Link>
-              <a
-                href="https://github.com/adryells?tab=repositories"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.secondaryBtn}
-              >
-                <FaGithub size={16} aria-hidden="true" />
-                <span>{t('view_github')}</span>
-              </a>
             </div>
 
             <div className={styles.socialWrapper}>
@@ -155,41 +157,15 @@ const Home = () => {
             </div>
           </div>
 
-          <aside className={styles.profileCard} aria-label="Developer profile summary">
-            <div className={styles.cardTopBar}>
-              <div className={styles.windowDots} aria-hidden="true">
-                <span />
-                <span />
-                <span />
-              </div>
-              <span className={styles.terminalTitle}>~/whoami</span>
-            </div>
-
-            <div className={styles.profileHeader}>
-              <img
-                src="/assets/pp/paulo-2b.jpg"
-                srcSet="/assets/pp/paulo-2b.webp 1x, /assets/pp/paulo-2b.jpg 2x"
-                alt="Paulo Adryell"
-                className={styles.profileImage}
-                width="96"
-                height="96"
-              />
-              <div>
-                <div className={styles.profileHandle}>@adryells</div>
-                <div className={styles.profileMeta}>Python · Java · TypeScript</div>
-              </div>
-            </div>
-
-            <div className={styles.statsGrid}>
-              {stats.map((stat) => (
-                <div key={stat.label} className={styles.statCell}>
-                  <span className={styles.statLabel}>{stat.label}</span>
-                  <strong className={styles.statValue}>{stat.value}</strong>
-                </div>
-              ))}
-            </div>
-          </aside>
         </section>
+        <aside className={styles.statsGrid}>
+          {stats.map((stat) => (
+            <div key={stat.label} className={styles.statCell}>
+              <span className={styles.statLabel}>{stat.label}</span>
+              <strong className={styles.statValue}>{stat.value}</strong>
+            </div>
+          ))}
+        </aside>
 
         {/* Engineering Pillars */}
         <section className={`${styles.section} scrollReveal`}>

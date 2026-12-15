@@ -8,12 +8,16 @@
 }
 
 .hero {
-  display: grid;
-  grid-template-columns: 1.25fr 0.95fr;
-  gap: 36px;
-  align-items: center;
+  padding: 56px 0 145px;
+  margin-bottom: -36px;
 }
-
+.identity { display:flex; align-items:center; gap:18px; }
+.profileImage {
+  width:96px;
+  height:96px;
+  border-radius:50%;
+  border:2px solid #9edfd4;
+}
 .heroContent {
   display: flex;
   flex-direction: column;
@@ -60,7 +64,7 @@
 }
 
 .heroTitle {
-  font-size: clamp(2.5rem, 5vw, 3.8rem);
+  font-size: clamp(2.45rem, 6vw, 5rem);
   font-weight: 800;
   letter-spacing: -0.04em;
   line-height: 1.05;
@@ -135,93 +139,17 @@
   margin-top: 4px;
 }
 
-/* Profile Card */
-.profileCard {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
-  border-radius: 20px;
-  box-shadow: var(--shadow-card);
-  overflow: hidden;
-}
-
-.cardTopBar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 12px 16px;
-  background-color: var(--bg-surface-elevated);
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.windowDots {
-  display: flex;
-  gap: 6px;
-}
-
-.windowDots span {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background-color: var(--border-strong);
-}
-
-.terminalTitle {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--text-muted);
-}
-
-.profileHeader {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 20px;
-  border-bottom: 1px solid var(--border-subtle);
-}
-
-.profileImage {
-  width: 84px;
-  height: 84px;
-  border-radius: 16px;
-  object-fit: cover;
-  border: 2px solid var(--accent);
-}
-
-.profileHandle {
-  font-family: var(--font-mono);
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--text-primary);
-}
-
-.profileMeta {
-  font-size: 0.88rem;
-  color: var(--text-muted);
-  margin-top: 2px;
-}
-
 .statsGrid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(4, 1fr);
+  gap:24px;
 }
-
 .statCell {
-  padding: 16px 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  border-right: 1px solid var(--border-subtle);
-  border-bottom: 1px solid var(--border-subtle);
+  display:grid;
+  gap:6px;
+  padding-left:16px;
+  border-left:2px solid var(--accent);
 }
-
-.statCell:nth-child(2n) {
-  border-right: none;
-}
-
-.statCell:nth-last-child(-n + 2) {
-  border-bottom: none;
-}
-
 .statLabel {
   font-family: var(--font-mono);
   font-size: 0.74rem;
@@ -481,9 +409,8 @@
 }
 
 @media (max-width: 900px) {
-  .hero {
-    grid-template-columns: 1fr;
-  }
+  .hero { padding: 36px 0 180px; }
+  .statsGrid { grid-template-columns: repeat(2,1fr); }
 
   .aboutColumns,
   .splitGrid {
@@ -497,6 +424,17 @@
     gap: 48px;
   }
 
+  .hero { padding: 26px 0 194px; margin-bottom:-18px; }
+  .profileImage { width:76px; height:76px; }
+  .identity { gap:12px; }
+  .statusBadge { font-size:.68rem; border:0; padding:0; background:transparent; }
+  .statusDot { flex-shrink:0; }
+  .heroRole { font-size:.94rem; text-wrap: balance; }
+  .heroTagline { font-size:1rem; }
+  .ctaRow { gap:8px; }
+  .primaryBtn,.secondaryBtn { padding:10px; font-size:.81rem; }
+  .statValue { font-size:.84rem; }
+  .statCell { padding-left:9px; }
   .aboutCard {
     padding: 22px;
   }

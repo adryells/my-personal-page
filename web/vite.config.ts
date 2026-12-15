@@ -13,7 +13,7 @@ export default defineConfig({
         name: 'Adryell Personal Page',
         short_name: 'Adryell',
         description: 'Personal portfolio and resume of Adryell',
-        theme_color: '#007acc',
+        theme_color: '#0e323f',
         background_color: '#ffffff',
         display: 'standalone',
         scope: '/',

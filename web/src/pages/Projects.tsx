@@ -66,7 +66,8 @@ const Projects: React.FC = () => {
         twitterCard="summary"
       />
       <div className={styles.container}>
-        <div className={styles.pageHeader}>
+        <div className={`horizon compact ${styles.pageHeader}`}>
+          <div className="landscape" aria-hidden="true" />
           <div>
             <p className={styles.eyebrow}>{t('projects_eyebrow')}</p>
             <h1 className={styles.title}>{t('projects')}</h1>

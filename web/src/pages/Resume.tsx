@@ -68,7 +68,8 @@ const Resume: React.FC = () => {
         twitterCard="summary"
       />
       <div className={styles.container}>
-        <div className={styles.header}>
+        <div className={`horizon compact ${styles.header}`}>
+          <div className="landscape" aria-hidden="true" />
           <div>
             <h1 className={styles.title}>{t('resume')}</h1>
             <p className={styles.subtitle}>Paulo Adryell · {t('profession')}</p>
