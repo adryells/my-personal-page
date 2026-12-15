@@ -64,7 +64,7 @@ const Resume: React.FC = () => {
         title={`Paulo Adryell — ${t('resume')}`}
         description="Currículo de Paulo Adryell, desenvolvedor backend"
         url="https://www.adryell.com/resume"
-        image="/assets/pp/pic.jpg"
+        image="/assets/pp/paulo-2b.jpg"
         twitterCard="summary"
       />
       <div className={styles.container}>

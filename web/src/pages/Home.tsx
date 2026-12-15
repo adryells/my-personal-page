@@ -82,7 +82,7 @@ const Home = () => {
         title={`Paulo Adryell — ${t('home')}`}
         description="Personal page of Paulo Adryell, backend developer"
         url="https://www.adryell.com/"
-        image="/assets/pp/pic.jpg"
+        image="/assets/pp/paulo-2b.jpg"
         twitterCard="summary_large_image"
         twitterCreator="@adryells"
         ldJson={{
@@ -167,8 +167,8 @@ const Home = () => {
 
             <div className={styles.profileHeader}>
               <img
-                src="/assets/pp/pic.jpg"
-                srcSet="/assets/pp/pic.webp 1x, /assets/pp/pic.jpg 2x"
+                src="/assets/pp/paulo-2b.jpg"
+                srcSet="/assets/pp/paulo-2b.webp 1x, /assets/pp/paulo-2b.jpg 2x"
                 alt="Paulo Adryell"
                 className={styles.profileImage}
                 width="96"
